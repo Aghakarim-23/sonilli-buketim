@@ -1,38 +1,36 @@
-
-import React from 'react'
+import React from "react";
 
 const flowers = [
   {
-    name: 'Pink Roses',
-    description: 'Zərif və romantik',
-    price: '45 AZN',
-    image: 'https://images.unsplash.com/photo-1494972308805-463bc619d34e?w=600'
+    name: "Pink Roses",
+    description: "Zərif və romantik",
+    price: "45 AZN",
+    image: "https://images.unsplash.com/photo-1494972308805-463bc619d34e?w=600",
   },
   {
-    name: 'Pink Tulips',
-    description: 'Sadə və eleqant',
-    price: '35 AZN',
-    image: 'https://images.unsplash.com/photo-1520763185298-1b434c919102?w=600'
+    name: "Pink Tulips",
+    description: "Sadə və eleqant",
+    price: "35 AZN",
+    image: "https://images.unsplash.com/photo-1520763185298-1b434c919102?w=600",
   },
   {
-    name: 'Peony Dream',
-    description: 'Xüsusi anlar üçün',
-    price: '60 AZN',
-    image: 'https://images.unsplash.com/photo-1563241527-3004b7be0ffd?w=600'
-  }
-]
+    name: "Peony Dream",
+    description: "Xüsusi anlar üçün",
+    price: "60 AZN",
+    image: "https://images.unsplash.com/photo-1563241527-3004b7be0ffd?w=600",
+  },
+];
 
 const Home = () => {
   return (
     <main className="min-h-screen bg-[#fffafa] text-[#49343c]">
-
       {/* HERO */}
       <section className="px-6 pt-8 pb-16">
         <nav className="flex items-center justify-between">
           {/* <h1 className="text-2xl font-semibold tracking-tight">
             bloom<span className="text-[#e88fa5]">.</span>
           </h1> */}
-          <img src="/logo.jpg" alt="Logo"  className="h-10 w-10 rounded-full"/>
+          <img src="/logo.jpg" alt="Logo" className="h-10 w-10 rounded-full" />
           <a href="#collection" className="text-sm font-medium">
             Kolleksiya →
           </a>
@@ -45,9 +43,7 @@ const Home = () => {
 
           <h2 className="mt-5 text-5xl font-serif leading-tight">
             Hər çiçəkdə
-            <span className="block italic text-[#e88fa5]">
-              bir hiss var.
-            </span>
+            <span className="block italic text-[#e88fa5]">bir hiss var.</span>
           </h2>
 
           <p className="mx-auto mt-5 max-w-xs text-sm leading-7 text-[#927b83]">
@@ -77,9 +73,7 @@ const Home = () => {
           <p className="text-xs uppercase tracking-[0.25em] text-[#c47d91]">
             Our collection
           </p>
-          <h2 className="mt-3 text-3xl font-serif">
-            Seçilmiş güllər
-          </h2>
+          <h2 className="mt-3 text-3xl font-serif">Seçilmiş güllər</h2>
         </div>
 
         <div className="grid grid-cols-2 gap-4">
@@ -87,14 +81,14 @@ const Home = () => {
             <article
               key={flower.name}
               className={`overflow-hidden rounded-2xl bg-white ${
-                index === 0 ? 'col-span-2' : ''
+                index === 0 ? "col-span-2" : ""
               }`}
             >
               <img
                 src={flower.image}
                 alt={flower.name}
                 className={`w-full object-cover ${
-                  index === 0 ? 'h-64' : 'h-40'
+                  index === 0 ? "h-64" : "h-40"
                 }`}
               />
 
@@ -130,7 +124,11 @@ const Home = () => {
           </p>
 
           <a
-            href="https://wa.me/+994503554705"
+            href={`https://wa.me/994503554705?text=${encodeURIComponent(
+              "Salam! 🌸 Buketlərinizlə maraqlanıram. Kolleksiyanız və qiymətlər haqqında məlumat verə bilərsiniz?",
+            )}`}
+            target="_blank"
+            rel="noopener noreferrer"
             className="mt-7 inline-block rounded-full bg-white px-8 py-4 text-sm font-semibold"
           >
             Sifariş et →
@@ -141,9 +139,8 @@ const Home = () => {
           © 2026 bloom. All flowers, all feelings.
         </p>
       </section>
-
     </main>
-  )
-}
+  );
+};
 
-export default Home
+export default Home;
