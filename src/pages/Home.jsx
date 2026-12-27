@@ -124,12 +124,9 @@ const Home = () => {
           </p>
 
           <a
-            href={`https://wa.me/994503554705?text=${encodeURIComponent(
-              "Salam! 🌸 Buketlərinizlə maraqlanıram. Kolleksiyanız və qiymətlər haqqında məlumat verə bilərsiniz?",
-            )}`}
+            href="https://api.whatsapp.com/send?phone=994503554705&text=Salam%21%20Buketlerinizle%20maraqlaniram."
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-7 inline-block rounded-full bg-white px-8 py-4 text-sm font-semibold"
           >
             Sifariş et →
           </a>
