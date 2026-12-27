@@ -130,7 +130,7 @@ const Home = () => {
           </p>
 
           <a
-            href="https://wa.me/"
+            href="https://wa.me/+994503554705"
             className="mt-7 inline-block rounded-full bg-white px-8 py-4 text-sm font-semibold"
           >
             Sifariş et →
