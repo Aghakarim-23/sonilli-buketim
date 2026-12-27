@@ -32,7 +32,7 @@ const Home = () => {
           {/* <h1 className="text-2xl font-semibold tracking-tight">
             bloom<span className="text-[#e88fa5]">.</span>
           </h1> */}
-          <img src="../public/logo.jpg" alt="Logo"  className="h-10 w-10 rounded-full"/>
+          <img src="/logo.jpg" alt="Logo"  className="h-10 w-10 rounded-full"/>
           <a href="#collection" className="text-sm font-medium">
             Kolleksiya →
           </a>
