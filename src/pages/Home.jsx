@@ -124,7 +124,9 @@ const Home = () => {
           </p>
 
           <a
-            href="https://wa.me/994503554705?text=Salam%21%20%F0%9F%8C%B8%20Buketlerinizle%20maraqlaniram."
+            href={`https://wa.me/994503554705?text=${encodeURIComponent(
+              "Salam! 🌷 Buketləriniz çox xoşuma gəldi. Mövcud modellər və qiymətlər haqqında məlumat almaq istərdim. 💗",
+            )}`}
             target="_blank"
             rel="noopener noreferrer"
             className="mt-7 inline-block rounded-full bg-white px-8 py-4 text-sm font-semibold text-[#49343c] transition hover:bg-[#fff0f3]"
